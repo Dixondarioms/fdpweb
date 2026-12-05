@@ -62,7 +62,7 @@ def subir(origen, destino, local):
 def borrar(clave, local):
     if local:
         fallar("--borrar solo funciona con la copia de internet.")
-    rclone("purge", "%s:%s/%s" % (REMOTO, CUBO, clave))
+    rclone("delete", "%s:%s/%s" % (REMOTO, CUBO, clave))
 
 
 def registrar(fila):

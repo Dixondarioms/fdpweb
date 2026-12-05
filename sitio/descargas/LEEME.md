@@ -31,6 +31,8 @@ Para no acumular costos, borra los enlaces que ya no se usen.
 5. **Conectar rclone con R2** (reemplaza los tres valores por los del paso 3):
    `rclone config create r2 s3 provider Cloudflare access_key_id <ACCESS_KEY_ID> secret_access_key <SECRET> endpoint https://<número de cuenta>.r2.cloudflarestorage.com acl private`
    La clave queda guardada en tu usuario de Windows, no en el repositorio.
+   Para comprobarlo: `rclone lsf r2:fdp-descargas` (sin errores = listo). `rclone lsd r2:` da "Access Denied" y es normal,
+   porque la clave solo tiene permiso sobre `fdp-descargas`.
 6. **Publicar la web** una vez (para que exista `/descargas/`): `npx.cmd wrangler deploy`.
 
 ## Crear un enlace para un cliente
