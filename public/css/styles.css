@@ -1674,6 +1674,16 @@ button { font: inherit; }
 .page-404 .slide__text { margin: 0 auto; }
 .page-404 .slide__actions { justify-content: center; }
 
+/* ===== Descargas privadas (/descargas/<clave>/, la arma sitio/worker.js) ===== */
+.descarga__lista { flex-direction: column; align-items: center; }
+.descarga__btn { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+.descarga__nota {
+  margin-top: 1.2rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+.descarga__nota a { color: #fff; text-decoration: underline; }
+
 /* ===== Botón flotante de WhatsApp ===== */
 .fab {
   position: fixed;

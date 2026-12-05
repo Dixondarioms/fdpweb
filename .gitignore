@@ -19,3 +19,6 @@ desktop.ini
 # Videos terminados para redes sociales (se generan con videos/generador)
 videos-redes/
 __pycache__/
+
+# Registro local de enlaces privados de descarga (claves y notas de clientes)
+sitio/descargas/enlaces-privados.csv

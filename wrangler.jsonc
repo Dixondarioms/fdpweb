@@ -9,10 +9,16 @@
     // Solo se sube la carpeta public (esta configuración y LEEME.md quedan fuera)
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/video/*"],
+    // ...y /descargas/* (espacio privado de descargas para clientes, ver sitio/descargas/LEEME.md)
+    "run_worker_first": ["/video/*", "/descargas/*"],
     // Las direcciones que no existen muestran public/404.html
     "not_found_handling": "404-page"
   },
+  // Almacenamiento privado (Cloudflare R2) con el software que descargan los clientes.
+  // No es público: solo se llega a sus archivos a través de /descargas/<clave>/.
+  "r2_buckets": [
+    { "binding": "DESCARGAS", "bucket_name": "fdp-descargas" }
+  ],
   // La web solo responde en el dominio propio: sin copias públicas en *.workers.dev ni URLs de vista previa
   "workers_dev": false,
   "preview_urls": false,

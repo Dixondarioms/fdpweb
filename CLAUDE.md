@@ -22,8 +22,14 @@ secciones y diseño, explicando cada paso en español sencillo, sin jerga técni
   - `img/p/`: capturas de las páginas de proyecto; `img/og/`: la imagen para redes (1200×630) de cada página de proyecto.
   - `404.html`, `_headers` (seguridad y caché), `robots.txt` y `sitemap.xml` (lista de páginas para Google).
 - `wrangler.jsonc` publica `public/` en **Cloudflare Workers** (archivos estáticos) y conecta el dominio. No toques sus `routes`.
-- `sitio/worker.js` solo atiende `/video/*`: entrega los videos por partes ("Range"), que Safari en iPhone exige para
-  reproducirlos. Todo lo demás lo sirven los archivos estáticos con las cabeceras de `_headers`.
+- `sitio/worker.js` solo atiende `/video/*` y `/descargas/*`. En `/video/*` entrega los videos por partes ("Range"), que
+  Safari en iPhone exige para reproducirlos. Todo lo demás lo sirven los archivos estáticos con las cabeceras de `_headers`
+  (que no se aplican a lo que responde el worker: por eso `SEGURIDAD` en `worker.js` repite esas protecciones).
+- **Descargas privadas para clientes** (`/descargas/<clave>/`): el software está en el almacenamiento R2 `fdp-descargas`
+  (enlace `DESCARGAS`), en una carpeta por clave al azar; no es público ni aparece en ningún enlace de la web. Se crean y borran
+  con `python sitio/descargas/nuevo-enlace.py` (sube con rclone, que aguanta archivos de muchos GB). Guía:
+  `sitio/descargas/LEEME.md`. Las claves y notas de clientes quedan en `sitio/descargas/enlaces-privados.csv`, fuera de git:
+  nunca las subas ni las muestres en la web. La página usa `VERSION_CSS` en `worker.js`: súbelo junto con el `?v=` de las páginas.
 - **Versión en inglés** (`public/en/`): se genera desde el español con `python sitio/ingles/construir.py`; no edites
   `public/en/` a mano. Las traducciones están en `sitio/ingles/traducciones.json` ("textos": español → inglés, y "whatsapp":
   el mensaje ya escrito de cada página). Después de cambiar un texto en español, corre el programa: si avisa de "textos sin
