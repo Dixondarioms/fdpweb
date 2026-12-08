@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Falcon VR: simulador de paracaidismo en realidad virtual | FDP Simuladores</title>
+  <meta name="description" content="Simulador de paracaidismo en realidad virtual: arnés suspendido, mandos reales, caída libre y vuelo bajo campana, puesto del instructor y evaluación de cada salto. Llave en mano, en tu sala.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://fdpsoftware.org/proyectos/falcon-vr/">
+  <link rel="alternate" hreflang="es" href="https://fdpsoftware.org/proyectos/falcon-vr/">
+  <link rel="alternate" hreflang="en" href="https://fdpsoftware.org/en/proyectos/falcon-vr/">
+  <link rel="alternate" hreflang="x-default" href="https://fdpsoftware.org/proyectos/falcon-vr/">
+  <meta name="theme-color" content="#0b0d1a">
+
+  <!-- Vista previa al compartir en redes (WhatsApp, Facebook, LinkedIn, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FDP Software">
+  <meta property="og:locale" content="es_VE">
+  <meta property="og:url" content="https://fdpsoftware.org/proyectos/falcon-vr/">
+  <meta property="og:title" content="Falcon VR: simulador de paracaidismo en realidad virtual | FDP Simuladores">
+  <meta property="og:description" content="Simulador de paracaidismo en realidad virtual: arnés suspendido, mandos reales, caída libre y vuelo bajo campana, puesto del instructor y evaluación de cada salto. Llave en mano, en tu sala.">
+  <meta property="og:image" content="https://fdpsoftware.org/img/og/falcon-vr.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Falcon VR, de FDP Software">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Falcon VR: simulador de paracaidismo en realidad virtual | FDP Simuladores">
+  <meta name="twitter:description" content="Simulador de paracaidismo en realidad virtual: arnés suspendido, mandos reales, caída libre y vuelo bajo campana, puesto del instructor y evaluación de cada salto. Llave en mano, en tu sala.">
+  <meta name="twitter:image" content="https://fdpsoftware.org/img/og/falcon-vr.jpg">
+
+  <!-- Datos del proyecto para Google (no se ejecuta: es solo información) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://fdpsoftware.org/#organizacion",
+        "name": "FDP Software",
+        "url": "https://fdpsoftware.org/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Falcon VR",
+        "url": "https://fdpsoftware.org/proyectos/falcon-vr/",
+        "description": "Simulador de paracaidismo en realidad virtual: arnés suspendido, mandos reales, caída libre y vuelo bajo campana, puesto del instructor y evaluación de cada salto. Llave en mano, en tu sala.",
+        "image": "https://fdpsoftware.org/img/og/falcon-vr.jpg",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Windows",
+        "inLanguage": "es",
+        "author": {
+          "@id": "https://fdpsoftware.org/#organizacion"
+        },
+        "publisher": {
+          "@id": "https://fdpsoftware.org/#organizacion"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://fdpsoftware.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Falcon VR",
+            "item": "https://fdpsoftware.org/proyectos/falcon-vr/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="/img/favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css?v=20261208">
+</head>
+<body>
+
+  <!-- ===== Encabezado flotante ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="FDP Software, inicio">
+        <img src="/img/logo-fdp-dark.png" alt="" width="40" height="40" class="logo__img">
+        <span class="logo__text">FDP Software</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="/#soluciones">Soluciones</a>
+        <a href="/#proyectos">Proyectos</a>
+        <a href="/#simuladores">Simuladores</a>
+        <a href="/#apps">Apps</a>
+        <a href="/#sectores">Sectores</a>
+        <a href="/#nosotros">Nosotros</a>
+        <a href="/en/proyectos/falcon-vr/" class="nav__lang" hreflang="en" lang="en" aria-label="English version">EN</a>
+        <a href="#contacto" class="btn btn--dark btn--small">Contáctanos</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Portada del proyecto: video de fondo en silencio, con botón de pausa ===== -->
+    <section class="vband vband--page" data-video aria-labelledby="falconvr-titulo">
+      <div class="vband__media">
+        <video muted loop playsinline preload="none" data-autoplay data-poster="/video/falconvr/fondo.webp" width="1920" height="1080" aria-hidden="true">
+          <source src="/video/falconvr/salto-1280.mp4" type="video/mp4" media="(max-width: 900px)">
+          <source src="/video/falconvr/salto-1920.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="container vband__content">
+        <nav class="crumbs" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/#simuladores">Simuladores</a></li>
+            <li aria-current="page">Falcon VR</li>
+          </ol>
+        </nav>
+        <p class="vband__label">FDP Simuladores · Simulador de paracaidismo</p>
+        <h1 class="vband__title" id="falconvr-titulo">Falcon VR. El salto completo, en una sala. <button type="button" class="vtoggle" data-video-toggle data-name="el video de fondo" aria-label="Pausar el video de fondo"><svg viewBox="0 0 24 24" class="icon-pause" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg><svg viewBox="0 0 24 24" class="icon-play" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button></h1>
+        <p class="vband__text">Entrenamiento de paracaidismo en realidad virtual, con arnés suspendido y mandos reales. Cada salto se repite, se mide y se evalúa sin subir a la avioneta.</p>
+        <div class="slide__actions">
+          <a href="https://wa.me/584120846332?text=Hola%20FDP%20Software%2C%20quiero%20informaci%C3%B3n%20sobre%20Falcon%20VR%2C%20el%20simulador%20de%20paracaidismo." class="btn btn--light" target="_blank" rel="noopener">Solicita una demostración</a>
+          <a href="#incluye" class="btn btn--ghost-light">Qué incluye</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="page">
+      <div class="container">
+        <dl class="specs">
+          <div><dt>Puesto</dt><dd>Unos 3 × 3 metros</dd></div>
+          <div><dt>Caída libre</dt><dd>Desde 12.500 pies</dd></div>
+          <div><dt>Física</dt><dd>120 cálculos por segundo</dd></div>
+          <div><dt>Entrega</dt><dd>Llave en mano, en 14 semanas</dd></div>
+        </dl>
+      </div>
+
+      <!-- ===== Qué es ===== -->
+      <section class="section section--tight">
+        <div class="container split split--wide">
+          <div class="split__media">
+            <img src="/img/p/falconvr-manos.webp" srcset="/img/p/falconvr-manos-480.webp 480w, /img/p/falconvr-manos-800.webp 800w, /img/p/falconvr-manos.webp 853w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) calc(100vw - 48px), 584px" width="853" height="640" loading="lazy" alt="Vista del alumno en caída libre: sus manos con guantes y el altímetro, con la ciudad y el lago debajo">
+          </div>
+          <div>
+            <h2 class="display display--md">¿Qué es Falcon VR?</h2>
+            <p>Lleva el salto en paracaídas a una sala de instrucción. El alumno se cuelga de un arnés real, se pone un visor de realidad virtual y hace el salto completo: la salida de la avioneta, la caída libre, la apertura, el vuelo bajo campana y el aterrizaje, sobre una zona de salto en 3D.</p>
+            <ul class="checks">
+              <li>Más saltos por alumno: se repite la salida o el aterrizaje sin combustible, sin avioneta y sin depender del clima</li>
+              <li>Emergencias sin riesgo: las fallas que no se pueden provocar en un salto real se practican hasta que la respuesta sale sola</li>
+              <li>Evaluación objetiva: las mismas medidas para cada alumno y cada salto</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Qué incluye ===== -->
+      <section class="section section--tight" id="incluye">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="display display--md">Lo que ve, lo que siente y lo que se mide.</h2>
+            <p>El instructor configura el salto, el alumno sale, vuela la campana hasta el blanco y, al tocar tierra, aparece su resultado.</p>
+          </div>
+          <div class="pfeatures">
+            <article class="pfeature">
+              <span class="badge badge--violet" aria-hidden="true">1</span>
+              <h3>Realidad virtual</h3>
+              <p>El alumno mira a su alrededor con la cabeza: la avioneta, el horizonte, la campana y el suelo.</p>
+            </article>
+            <article class="pfeature">
+              <span class="badge badge--blue" aria-hidden="true">2</span>
+              <h3>Arnés que se mueve</h3>
+              <p>Cuelga de un arnés de paracaidista real que gira con la campana y lo baja al suelo en el momento del aterrizaje.</p>
+            </article>
+            <article class="pfeature">
+              <span class="badge badge--magenta" aria-hidden="true">3</span>
+              <h3>Mandos reales</h3>
+              <p>Los mandos y las bandas miden cuánto tira el alumno, y la campana virtual responde como la real.</p>
+            </article>
+            <article class="pfeature">
+              <span class="badge badge--teal" aria-hidden="true">4</span>
+              <h3>Viento en la cara</h3>
+              <p>Un ventilador gobernado por el simulador sopla más fuerte cuanto más rápido cae el alumno.</p>
+            </article>
+            <article class="pfeature">
+              <span class="badge badge--orange" aria-hidden="true">5</span>
+              <h3>Puesto del instructor</h3>
+              <p>Elige altura, viento, nubes y hora del día, ve lo mismo que el alumno y provoca fallas y emergencias en vivo.</p>
+            </article>
+            <article class="pfeature">
+              <span class="badge badge--green" aria-hidden="true">6</span>
+              <h3>Cada salto, medido</h3>
+              <p>Distancia al blanco, velocidad de aterrizaje y altura de apertura, guardadas para revisarlas después.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Llave en mano ===== -->
+      <section class="section section--tight">
+        <div class="container split">
+          <div>
+            <h2 class="display display--md">Llave en mano, en tu sala.</h2>
+            <p>El programa ya hace el salto completo. Para cada cliente fabricamos el puesto, lo llevamos al visor y al arnés, y lo instalamos en su sala en unas 14 semanas.</p>
+            <ul class="checks">
+              <li>Puesto de salto montado, calibrado y probado, con su puesto del instructor</li>
+              <li>Programa instalado, manual de operación y capacitación presencial de los instructores</li>
+              <li>Doce meses de soporte y actualizaciones, en español y desde Venezuela</li>
+              <li>Seguridad primero: el alumno nunca sube más de 50 cm, con un anticaídas independiente y dos paradas de emergencia</li>
+            </ul>
+            <p class="split__note">La sala necesita un espacio libre de 3 × 3 metros y 3,6 metros de alto, con piso de concreto.</p>
+          </div>
+          <div class="split__media">
+            <img src="/img/p/falconvr-caida-lago.webp" srcset="/img/p/falconvr-caida-lago-480.webp 480w, /img/p/falconvr-caida-lago-800.webp 800w, /img/p/falconvr-caida-lago.webp 853w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) calc(100vw - 48px), 584px" width="853" height="640" loading="lazy" alt="Paracaidista en caída libre sobre las montañas y el lago">
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Galería ===== -->
+      <section class="section section--tight" id="galeria">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="display display--md">Así se ve.</h2>
+            <p>Imágenes reales del programa.</p>
+          </div>
+          <div class="pgallery">
+            <figure class="is-full">
+              <img src="/img/p/falconvr-campana.webp" srcset="/img/p/falconvr-campana-480.webp 480w, /img/p/falconvr-campana-800.webp 800w, /img/p/falconvr-campana-1200.webp 1200w, /img/p/falconvr-campana.webp 1920w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) calc(100vw - 48px), 1192px" width="1920" height="1080" loading="lazy" alt="Paracaidista bajo una campana de colores sobre la ciudad y el lago">
+              <figcaption>Vuelo bajo campana hacia la zona de aterrizaje</figcaption>
+            </figure>
+            <figure>
+              <img src="/img/p/falconvr-cabina.webp" srcset="/img/p/falconvr-cabina-480.webp 480w, /img/p/falconvr-cabina-800.webp 800w, /img/p/falconvr-cabina-1200.webp 1200w, /img/p/falconvr-cabina.webp 1920w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) calc(50vw - 36px), 584px" width="1920" height="1080" loading="lazy" alt="Paracaidistas sentados dentro de la avioneta, con la puerta y las nubes al fondo">
+              <figcaption>Dentro de la avioneta, antes del salto</figcaption>
+            </figure>
+            <figure>
+              <img src="/img/p/falconvr-avioneta.webp" srcset="/img/p/falconvr-avioneta-480.webp 480w, /img/p/falconvr-avioneta-800.webp 800w, /img/p/falconvr-avioneta.webp 853w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) calc(50vw - 36px), 584px" width="853" height="480" loading="lazy" alt="Avioneta con la marca Falcon VR en vuelo sobre las montañas y las nubes">
+              <figcaption>La salida, desde la avioneta</figcaption>
+            </figure>
+            <figure>
+              <img src="/img/p/falconvr-caida-libre.webp" srcset="/img/p/falconvr-caida-libre-480.webp 480w, /img/p/falconvr-caida-libre-800.webp 800w, /img/p/falconvr-caida-libre-1200.webp 1200w, /img/p/falconvr-caida-libre.webp 1920w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) calc(50vw - 36px), 584px" width="1920" height="1080" loading="lazy" alt="Varios paracaidistas en caída libre sobre la ciudad, las nubes y el lago">
+              <figcaption>Caída libre en grupo</figcaption>
+            </figure>
+            <figure>
+              <img src="/img/p/falconvr-campana-rayas.webp" srcset="/img/p/falconvr-campana-rayas-480.webp 480w, /img/p/falconvr-campana-rayas-800.webp 800w, /img/p/falconvr-campana-rayas.webp 853w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1240px) calc(50vw - 36px), 584px" width="853" height="480" loading="lazy" alt="Paracaidista bajo una campana rectangular a rayas entre las nubes">
+              <figcaption>La campana responde a los mandos</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contacto ===== -->
+      <section class="section cta cta--brand" id="contacto">
+        <div class="container">
+          <h2 class="display display--md">¿Quieres probar Falcon VR?</h2>
+          <p>Agenda una demostración o cuéntanos qué necesitas. Te respondemos por WhatsApp o por correo.</p>
+          <div class="cta__actions">
+            <a href="https://wa.me/584120846332?text=Hola%20FDP%20Software%2C%20quiero%20informaci%C3%B3n%20sobre%20Falcon%20VR%2C%20el%20simulador%20de%20paracaidismo." class="btn btn--light" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+            <a href="mailto:contacto@fdpsoftware.org?subject=Falcon%20VR" class="btn btn--ghost-light">contacto@fdpsoftware.org</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Otros proyectos ===== -->
+      <section class="section section--tight others">
+        <div class="container">
+          <h2 class="more__title">Otros proyectos</h2>
+          <svg class="glyph-defs" width="0" height="0" aria-hidden="true" focusable="false">
+                      <defs>
+                        <linearGradient id="fdp-arco" x1="0" y1="0.2" x2="1" y2="0.8">
+                <stop offset="0" stop-color="#2a36b0"/>
+                <stop offset="0.2" stop-color="#15806f"/>
+                <stop offset="0.38" stop-color="#2f9440"/>
+                <stop offset="0.54" stop-color="#d6a52a"/>
+                <stop offset="0.7" stop-color="#d0701e"/>
+                <stop offset="0.86" stop-color="#b3246a"/>
+                <stop offset="1" stop-color="#3f20c4"/>
+              </linearGradient>
+                        <linearGradient id="fdp-lustre" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#fff" stop-opacity="0.75"/>
+                          <stop offset="0.45" stop-color="#fff" stop-opacity="0.12"/>
+                          <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                    </svg>
+          <div class="more">
+            <a href="/proyectos/aeroescuela/"><svg class="glyph" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="20" y="39" text-anchor="middle">A</text></g><g class="glyph__lustre"><text x="20" y="39" text-anchor="middle">A</text></g><g class="glyph__brillo"><text x="20" y="39" text-anchor="middle">A</text></g></svg>AeroEscuela</a>
+            <a href="/proyectos/sigma-mro/"><svg class="glyph" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="20" y="39" text-anchor="middle">Σ</text></g><g class="glyph__lustre"><text x="20" y="39" text-anchor="middle">Σ</text></g><g class="glyph__brillo"><text x="20" y="39" text-anchor="middle">Σ</text></g></svg>SIGMA MRO</a>
+            <a href="/proyectos/simuladores-de-tiro/"><svg class="glyph" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="20" y="39" text-anchor="middle">T</text></g><g class="glyph__lustre"><text x="20" y="39" text-anchor="middle">T</text></g><g class="glyph__brillo"><text x="20" y="39" text-anchor="middle">T</text></g></svg>Tiro antiaéreo</a>
+            <a href="/proyectos/entrenamiento-tactico/"><svg class="glyph" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="20" y="39" text-anchor="middle">S</text></g><g class="glyph__lustre"><text x="20" y="39" text-anchor="middle">S</text></g><g class="glyph__brillo"><text x="20" y="39" text-anchor="middle">S</text></g></svg>Entrenamiento táctico y estratégico</a>
+            <a href="/proyectos/escenarios-3d/"><svg class="glyph" viewBox="0 0 72 48" width="72" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="36" y="39" text-anchor="middle">3D</text></g><g class="glyph__lustre"><text x="36" y="39" text-anchor="middle">3D</text></g><g class="glyph__brillo"><text x="36" y="39" text-anchor="middle">3D</text></g></svg>Escenarios 3D de Venezuela</a>
+            <a href="/proyectos/control-aereo/"><svg class="glyph" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="20" y="39" text-anchor="middle">S</text></g><g class="glyph__lustre"><text x="20" y="39" text-anchor="middle">S</text></g><g class="glyph__brillo"><text x="20" y="39" text-anchor="middle">S</text></g></svg>Control e interceptación aérea</a>
+            <a href="/proyectos/apps-moviles/"><svg class="glyph" viewBox="0 0 52 48" width="52" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><path class="lleno" d="M15 9 L39 24 L15 39 Z"/></g><g class="glyph__lustre"><path class="lleno" d="M15 9 L39 24 L15 39 Z"/></g><g class="glyph__brillo"><path class="lleno" d="M15 9 L39 24 L15 39 Z"/></g></svg>Apps móviles</a>
+            <a href="/proyectos/simak/"><svg class="glyph" viewBox="0 0 72 48" width="72" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="36" y="39" text-anchor="middle">SK</text></g><g class="glyph__lustre"><text x="36" y="39" text-anchor="middle">SK</text></g><g class="glyph__brillo"><text x="36" y="39" text-anchor="middle">SK</text></g></svg>SIMAK · Tiro con láser</a>
+            <a href="/proyectos/adminia/"><svg class="glyph" viewBox="0 0 72 48" width="72" height="48" aria-hidden="true" focusable="false"><g class="glyph__tubo"><text x="36" y="39" text-anchor="middle">Bs</text></g><g class="glyph__lustre"><text x="36" y="39" text-anchor="middle">Bs</text></g><g class="glyph__brillo"><text x="36" y="39" text-anchor="middle">Bs</text></g></svg>Adminia · Gestión comercial</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__grid">
+            <div class="footer__brand">
+              <a href="/" class="logo" aria-label="FDP Software, inicio">
+                <img src="/img/logo-fdp-dark.png" alt="" width="40" height="40" class="logo__img" loading="lazy">
+                <span class="logo__text">FDP Software</span>
+              </a>
+              <p>Desarrollo, mantenimiento y distribución de software digital de alta gama.</p>
+            </div>
+
+            <div>
+              <h2>Proyectos</h2>
+              <ul>
+                <li><a href="/proyectos/sigma-mro/">SIGMA MRO</a></li>
+                <li><a href="/proyectos/adminia/">Adminia</a></li>
+                <li><a href="/proyectos/aeroescuela/">Simulador de vuelo</a></li>
+                <li><a href="/proyectos/simak/">SIMAK: tiro con láser</a></li>
+                <li><a href="/proyectos/simuladores-de-tiro/">Tiro antiaéreo</a></li>
+                <li><a href="/proyectos/falcon-vr/">Paracaidismo en realidad virtual</a></li>
+                <li><a href="/proyectos/entrenamiento-tactico/">Entrenamiento táctico</a></li>
+                <li><a href="/proyectos/escenarios-3d/">Escenarios 3D</a></li>
+                <li><a href="/proyectos/control-aereo/">Control aéreo</a></li>
+                <li><a href="/proyectos/apps-moviles/">Apps móviles</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h2>Empresa</h2>
+              <ul>
+                <li><a href="/#soluciones">Soluciones</a></li>
+                <li><a href="/servicios/">Servicios</a></li>
+                <li><a href="/#sectores">Sectores</a></li>
+                <li><a href="/#nosotros">Nosotros</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h2>Contacto</h2>
+              <ul>
+                <li><a href="mailto:contacto@fdpsoftware.org">contacto@fdpsoftware.org</a></li>
+                <li><a href="https://wa.me/584120846332?text=Hola%20FDP%20Software%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones." target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="https://www.instagram.com/freethepress05/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.tiktok.com/@freethepress5" target="_blank" rel="noopener">TikTok</a></li>
+                <li>Venezuela</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p>© <span id="year">2026</span> FDP SOFTWARE. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="fab" href="https://wa.me/584120846332?text=Hola%20FDP%20Software%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/><path d="M8 10h8M8 13.5h5"/></svg>
+  </a>
+
+  <script src="/js/main.js?v=20261208"></script>
+</body>
+</html>

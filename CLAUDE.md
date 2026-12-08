@@ -18,8 +18,9 @@ secciones y diseño, explicando cada paso en español sencillo, sin jerga técni
   - `video/simak/`: videos de SIMAK (fondo en bucle `fondo-1912.mp4` / `fondo-1280.mp4` para celular, un clip de 8 s por
     escenario y `sala.mp4`) con su imagen de espera `.webp`. `video/antiaereo/`: lo mismo para el simulador antiaéreo
     (fondo de 1920×760). `video/radar/`: control e interceptación aérea (fondo de 1680×900 con los paneles desenfocados y tres
-    clips del mapa). `video/falconvr/`: el fondo de Falcon VR, el simulador de paracaidismo (1920×1080, 15,6 s, solo el salto civil
-    desde el Cessna; `fondo-1280.mp4` para celular y `fondo.webp`), usado en la franja `#falconvr` de la portada. `docs/`: los dossiers en PDF (`simak-dossier.pdf`, `antiaereo-dossier.pdf` y `control-aereo-dossier.pdf`).
+    clips del mapa). `video/falconvr/`: el fondo de Falcon VR, el simulador de paracaidismo (`salto-1920.mp4` de 1920×1080 y 11,3 s,
+    `salto-1280.mp4` para celular y `fondo.webp`), en la franja `#falconvr` de la portada y en su página. Solo el salto civil desde la
+    avioneta: termina bajo la campana, antes de que aparezca la zona de salto del programa, que es una base aérea militar (ver regla 3). `docs/`: los dossiers en PDF (`simak-dossier.pdf`, `antiaereo-dossier.pdf` y `control-aereo-dossier.pdf`).
   - `img/p/`: capturas de las páginas de proyecto; `img/og/`: la imagen para redes (1200×630) de cada página de proyecto.
   - `404.html`, `_headers` (seguridad y caché), `robots.txt` y `sitemap.xml` (lista de páginas para Google).
 - `wrangler.jsonc` publica `public/` en **Cloudflare Workers** (archivos estáticos) y conecta el dominio. No toques sus `routes`.
@@ -47,7 +48,7 @@ secciones y diseño, explicando cada paso en español sencillo, sin jerga técni
 `inicio` (portada con carrusel: `slide-1` FDP Software, `slide-2` SIGMA MRO, `slide-3` Escenarios 3D,
 `slide-4` simulador de tiro antiaéreo, `slide-5` SIMAK) → `soluciones` (carril horizontal de tarjetas) → `proyectos` (SIGMA MRO destacado
 y una cuadrícula con AeroEscuela, entrenamiento táctico, Escenarios 3D y Adminia) → `simuladores` (seis tarjetas `.brand-project`, una por simulador) → `control` (control e interceptación aérea, `.vband--radar`) → `control-escenas` (tres clips) → `tiro` (simulador antiaéreo: franja con video de fondo, `.vband--franja`) → `tiro-escenarios` (seis clips) →
-`simak` (franja con video de fondo, `.vband`) → `simak-escenarios` (seis clips, `.clips`) → `falconvr` (Falcon VR, simulador de paracaidismo en realidad virtual: franja con video de fondo, `.vband`; aún sin página de proyecto) → `apps` (Marcelo Go, Minijuegos de Marcelo Go y Ritmo Diario en Google Play) → `sectores` (pestañas) →
+`simak` (franja con video de fondo, `.vband`) → `simak-escenarios` (seis clips, `.clips`) → `falconvr` (Falcon VR, simulador de paracaidismo en realidad virtual: franja con video de fondo, `.vband`) → `apps` (Marcelo Go, Minijuegos de Marcelo Go y Ritmo Diario en Google Play) → `sectores` (pestañas) →
 cita de la misión → `metodo` → `nosotros` (misión, visión, marcas y equipo por áreas) → `contacto` → pie de página.
 
 Cada diapositiva tiene enlace directo, por ejemplo `https://fdpsoftware.org/#slide-4`.
@@ -55,7 +56,8 @@ Cada diapositiva tiene enlace directo, por ejemplo `https://fdpsoftware.org/#sli
 ### Páginas de proyecto (`public/proyectos/`)
 
 `sigma-mro`, `aeroescuela`, `simuladores-de-tiro` (solo el simulador antiaéreo), `simak` (simulador de tiro con láser),
-`entrenamiento-tactico`, `escenarios-3d`, `control-aereo`, `apps-moviles` y `adminia` (gestión comercial). La de `simak` empieza con video de fondo (`.vband`)
+`entrenamiento-tactico`, `escenarios-3d`, `control-aereo`, `apps-moviles`, `adminia` (gestión comercial) y `falcon-vr` (simulador de
+paracaidismo en realidad virtual, presentado como proyecto llave en mano). Las de `simak` y `falcon-vr` empiezan con video de fondo (`.vband`)
 en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orden: portada oscura (`.phero`, con ruta de navegación `.crumbs`) → ficha rápida
 (`.specs`) → "Qué incluye" (`#incluye`, tarjetas `.pfeature`; en apps, filas `.prow`) → galería (`#galeria`,
 `.pgallery`, con `.is-full` para las capturas a lo ancho) → contacto (`#contacto`) → otros proyectos (`.more`) → pie.
@@ -64,7 +66,7 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
 - Cada una tiene su propio `<title>`, descripción, `canonical`, imagen para redes (`img/og/<nombre>.jpg`) y datos
   para Google (`application/ld+json`). Si cambias el nombre o la descripción de un proyecto, cámbialos en esos lugares.
 - El mensaje de WhatsApp de cada página ya nombra el proyecto (`...quiero%20informaci%C3%B3n%20sobre%20SIGMA%20MRO.`).
-- El encabezado, el pie de página y la lista "Otros proyectos" se repiten en las nueve páginas de proyecto y en `servicios/`: si cambias uno, cambia todos.
+- El encabezado, el pie de página y la lista "Otros proyectos" se repiten en las diez páginas de proyecto y en `servicios/`: si cambias uno, cambia todos.
 - Si agregas un proyecto: copia una página parecida, agrégala a `sitemap.xml`, enlázala desde la tarjeta del proyecto en
   `index.html`, desde el pie de página y desde "Otros proyectos" de las demás páginas.
 
@@ -107,7 +109,7 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
 - `videos/generador/calendario.py` arma `videos-redes/programar/` (video, portada y textos por publicación, más `calendario.html`) para programar en Meta Business Suite y TikTok Studio. La página publicada del calendario es https://claude.ai/artifact/YPZ1Yr9gQjsajYNHJTxaAk.
 - Revisa cada video antes de entregarlo (`... <nombre> previa 1,4.5,24`, o una hoja de cuadros con ffmpeg).
 - Redes de FDP: Instagram `@freethepress05` y TikTok `@freethepress5`. Están en `REDES` (en `engine.py`), en el pie
-  de página de las once páginas y en `sameAs` de los datos para Google de `index.html`; si cambian, cámbialas en todos.
+  de página de las doce páginas y en `sameAs` de los datos para Google de `index.html`; si cambian, cámbialas en todos.
 
 ## Reglas de contenido (obligatorias)
 
@@ -128,6 +130,8 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
    desenfoca los paneles laterales (ver `video/radar/`).
    En el entrenamiento táctico no muestres qué país real es cada bando (por ejemplo "Azul (Venezuela)"): tápalo.
    En SIMAK, la bandera y el escudo del uniforme del soldado de la portada y de la consola van difuminados.
+   En Falcon VR, la zona de salto del programa es una base aérea militar: no muestres la pista, los hangares ni el menú (nombra la
+   base), y usa solo el salto civil (nada del C-130, el Y-8, el Mi-17, la "tropa" ni saltadores con camuflaje).
    Tampoco uses grabaciones hechas con celular a pantallas de sistemas reales.
 4. **Revisa cada captura antes de publicarla**: no deben aparecer rutas de archivos de un computador
    (`C:\Users\...`), nombres de usuario, punteros del mouse ni datos personales. Si aparecen, recórtalos o tápalos
@@ -140,7 +144,7 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
 ## Velocidad
 
 - **Versión de CSS y JS**: `styles.css` y `main.js` se cargan con `?v=AAAAMMDD` y se guardan 30 días en caché.
-  Cada vez que los cambies, actualiza ese número en `index.html`, `404.html`, las nueve páginas de `proyectos/` y `servicios/`
+  Cada vez que los cambies, actualiza ese número en `index.html`, `404.html`, las diez páginas de `proyectos/` y `servicios/`
   (y luego regenera el inglés),
   o los visitantes seguirán viendo la versión vieja.
 - **Imágenes responsive**: cada imagen de contenido tiene versiones más pequeñas (`nombre-480.webp`, `nombre-800.webp`…)

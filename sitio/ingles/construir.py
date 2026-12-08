@@ -73,7 +73,8 @@ def whatsapp(m):
 
 def enlaces_en(h, p):
     # Rutas relativas de la portada (img/…, css/…) pasan a absolutas para que funcionen desde /en/
-    h = re.sub(r'(?<=["\s,])(img|css|js|fonts|video|docs)/', r"/\1/", h)
+    # (sin tocar type="video/mp4", que es el tipo del archivo y no una ruta)
+    h = re.sub(r'(?<!type=")(?<=["\s,])(img|css|js|fonts|video|docs)/', r"/\1/", h)
     h = re.sub(r'href="/(proyectos|servicios)/', r'href="/en/\1/', h)
     h = re.sub(r'href="/(#[^"]*)?"', lambda m: f'href="/en/{m.group(1) or ""}"', h)
     h = re.sub(r'"(https://fdpsoftware\.org)/((?:proyectos|servicios)/[^"]*)?"', lambda m: f'"{m.group(1)}/en/{m.group(2) or ""}"', h)

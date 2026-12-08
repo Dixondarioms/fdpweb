@@ -79,6 +79,7 @@ Y cada proyecto tiene su página propia, ideal para enviar por WhatsApp (se ve c
 - `https://fdpsoftware.org/proyectos/control-aereo/`
 - `https://fdpsoftware.org/proyectos/apps-moviles/`
 - `https://fdpsoftware.org/proyectos/adminia/` (Adminia: ventas, inventario y facturación para comercios)
+- `https://fdpsoftware.org/proyectos/falcon-vr/` (Falcon VR: simulador de paracaidismo en realidad virtual)
 
 ## 4. Correo contacto@fdpsoftware.org (gratis)
 
