@@ -18,7 +18,8 @@ secciones y diseño, explicando cada paso en español sencillo, sin jerga técni
   - `video/simak/`: videos de SIMAK (fondo en bucle `fondo-1912.mp4` / `fondo-1280.mp4` para celular, un clip de 8 s por
     escenario y `sala.mp4`) con su imagen de espera `.webp`. `video/antiaereo/`: lo mismo para el simulador antiaéreo
     (fondo de 1920×760). `video/radar/`: control e interceptación aérea (fondo de 1680×900 con los paneles desenfocados y tres
-    clips del mapa). `docs/`: los dossiers en PDF (`simak-dossier.pdf`, `antiaereo-dossier.pdf` y `control-aereo-dossier.pdf`).
+    clips del mapa). `video/falconvr/`: el fondo de Falcon VR, el simulador de paracaidismo (1920×1080, 15,6 s, solo el salto civil
+    desde el Cessna; `fondo-1280.mp4` para celular y `fondo.webp`), todavía sin sección en la página. `docs/`: los dossiers en PDF (`simak-dossier.pdf`, `antiaereo-dossier.pdf` y `control-aereo-dossier.pdf`).
   - `img/p/`: capturas de las páginas de proyecto; `img/og/`: la imagen para redes (1200×630) de cada página de proyecto.
   - `404.html`, `_headers` (seguridad y caché), `robots.txt` y `sitemap.xml` (lista de páginas para Google).
 - `wrangler.jsonc` publica `public/` en **Cloudflare Workers** (archivos estáticos) y conecta el dominio. No toques sus `routes`.
