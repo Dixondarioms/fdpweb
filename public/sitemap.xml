@@ -6,7 +6,7 @@
     <image:image><image:loc>https://fdpsoftware.org/img/og-fdp-software.jpg</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/proyecto-sigma-mro.webp</image:loc></image:image>
     <!-- OCULTO: <image:image><image:loc>https://fdpsoftware.org/img/tiro-vuelo.webp</image:loc></image:image> -->
-    <image:image><image:loc>https://fdpsoftware.org/img/aero-vuelo.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/aero-ue-vuelo.webp</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/proyecto-escenarios-3d.webp</image:loc></image:image>
   </url>
   <url>
@@ -48,14 +48,11 @@
     <loc>https://fdpsoftware.org/proyectos/aeroescuela/</loc>
     <lastmod>2026-10-23</lastmod>
     <image:image><image:loc>https://fdpsoftware.org/img/og/aeroescuela.jpg</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/aero-vuelo.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/aero-cabina.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-navegacion.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-aerodromo.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-aeropuerto-real.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-emergencias.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-evaluacion.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-nocturno.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/aero-ue-vuelo.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-ue-c172.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-ue-pa28.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-ue-g1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://fdpsoftware.org/img/p/aero-ue-noche.webp</image:loc></image:image>
   </url>
   <!-- OCULTO a pedido (no borrar):
   <url>
