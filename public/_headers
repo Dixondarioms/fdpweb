@@ -43,3 +43,16 @@
 # Fuentes: no cambian nunca
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Páginas ocultas a pedido (siguen existiendo, pero no tienen enlaces en la web): que Google no las muestre.
+# Si vuelven a mostrarse, borra estas líneas.
+/proyectos/simuladores-de-tiro/*
+  X-Robots-Tag: noindex
+/en/proyectos/simuladores-de-tiro/*
+  X-Robots-Tag: noindex
+/proyectos/entrenamiento-tactico/*
+  X-Robots-Tag: noindex
+/en/proyectos/entrenamiento-tactico/*
+  X-Robots-Tag: noindex
+/docs/antiaereo-dossier.pdf
+  X-Robots-Tag: noindex

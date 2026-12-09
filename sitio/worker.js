@@ -213,7 +213,7 @@ ${nota ? `      <p class="descarga__nota">${e(nota)}</p>\n` : ""}      <p class=
 }
 
 // Debe coincidir con el ?v= de styles.css en las páginas (ver CLAUDE.md, "Versión de CSS y JS")
-const VERSION_CSS = "20261208";
+const VERSION_CSS = "20261209";
 
 function escapar(t) {
   return String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

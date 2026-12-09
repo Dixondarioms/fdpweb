@@ -51,7 +51,15 @@ y una cuadrícula con AeroEscuela, entrenamiento táctico, Escenarios 3D y Admin
 `simak` (franja con video de fondo, `.vband`) → `simak-escenarios` (seis clips, `.clips`) → `falconvr` (Falcon VR, simulador de paracaidismo en realidad virtual: franja con video de fondo, `.vband`) → `apps` (Marcelo Go, Minijuegos de Marcelo Go y Ritmo Diario en Google Play) → `sectores` (pestañas) →
 cita de la misión → `metodo` → `nosotros` (misión, visión, marcas y equipo por áreas) → `contacto` → pie de página.
 
-Cada diapositiva tiene enlace directo, por ejemplo `https://fdpsoftware.org/#slide-4`.
+Cada diapositiva tiene enlace directo, por ejemplo `https://fdpsoftware.org/#slide-5`.
+
+**Ocultos a pedido (no borrar)**: el simulador de tiro antiaéreo (`slide-4`, `tiro`, `tiro-escenarios`, su tarjeta en
+`simuladores` y en el panel de FDP Simuladores) y el entrenamiento táctico (su tarjeta en `proyectos` y en `simuladores`) están
+dentro de comentarios `<!-- OCULTO a pedido ... FIN OCULTO -->` (o `<!-- OCULTO: ... -->` en una línea), igual que sus enlaces
+del pie de página y de "Otros proyectos" en todas las páginas y sus entradas de `sitemap.xml`. Sus páginas siguen existiendo,
+sin enlaces y con `noindex` en `_headers`. Para mostrarlos de nuevo: quita esos comentarios (busca "OCULTO"), borra su bloque
+de `_headers`, vuelve a poner `.sims` en 6 columnas (3 hasta 1000 px) en `styles.css`, el contador "Ver proyectos (7)" y la
+tarjeta de Escenarios 3D sin `media-card--wide` (como estaba, junto a la del entrenamiento táctico).
 
 ### Páginas de proyecto (`public/proyectos/`)
 

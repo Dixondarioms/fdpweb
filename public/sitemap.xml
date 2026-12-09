@@ -5,7 +5,7 @@
     <lastmod>2026-10-25</lastmod>
     <image:image><image:loc>https://fdpsoftware.org/img/og-fdp-software.jpg</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/proyecto-sigma-mro.webp</image:loc></image:image>
-    <image:image><image:loc>https://fdpsoftware.org/img/tiro-vuelo.webp</image:loc></image:image>
+    <!-- OCULTO: <image:image><image:loc>https://fdpsoftware.org/img/tiro-vuelo.webp</image:loc></image:image> -->
     <image:image><image:loc>https://fdpsoftware.org/img/aero-vuelo.webp</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/proyecto-escenarios-3d.webp</image:loc></image:image>
   </url>
@@ -57,6 +57,7 @@
     <image:image><image:loc>https://fdpsoftware.org/img/p/aero-evaluacion.webp</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/p/aero-nocturno.webp</image:loc></image:image>
   </url>
+  <!-- OCULTO a pedido (no borrar):
   <url>
     <loc>https://fdpsoftware.org/proyectos/simuladores-de-tiro/</loc>
     <lastmod>2026-10-25</lastmod>
@@ -70,6 +71,8 @@
     <image:image><image:loc>https://fdpsoftware.org/img/p/tiro-lluvia.webp</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/tiro-consola.webp</image:loc></image:image>
       </url>
+  FIN OCULTO -->
+  <!-- OCULTO a pedido (no borrar):
   <url>
     <loc>https://fdpsoftware.org/proyectos/entrenamiento-tactico/</loc>
     <lastmod>2026-10-23</lastmod>
@@ -81,6 +84,7 @@
     <image:image><image:loc>https://fdpsoftware.org/img/p/tactico-teatro-ficticio.webp</image:loc></image:image>
     <image:image><image:loc>https://fdpsoftware.org/img/p/tactico-objetivos.webp</image:loc></image:image>
   </url>
+  FIN OCULTO -->
   <url>
     <loc>https://fdpsoftware.org/proyectos/escenarios-3d/</loc>
     <lastmod>2026-10-23</lastmod>
@@ -147,18 +151,22 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://fdpsoftware.org/proyectos/aeroescuela/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fdpsoftware.org/en/proyectos/aeroescuela/"/>
   </url>
+  <!-- OCULTO a pedido (no borrar):
   <url>
     <loc>https://fdpsoftware.org/en/proyectos/simuladores-de-tiro/</loc>
     <lastmod>2026-10-25</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fdpsoftware.org/proyectos/simuladores-de-tiro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fdpsoftware.org/en/proyectos/simuladores-de-tiro/"/>
   </url>
+  FIN OCULTO -->
+  <!-- OCULTO a pedido (no borrar):
   <url>
     <loc>https://fdpsoftware.org/en/proyectos/entrenamiento-tactico/</loc>
     <lastmod>2026-10-25</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://fdpsoftware.org/proyectos/entrenamiento-tactico/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fdpsoftware.org/en/proyectos/entrenamiento-tactico/"/>
   </url>
+  FIN OCULTO -->
   <url>
     <loc>https://fdpsoftware.org/en/proyectos/escenarios-3d/</loc>
     <lastmod>2026-10-25</lastmod>
