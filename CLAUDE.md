@@ -86,9 +86,10 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
   los puntos del radar). Secciones blancas, gris claro (`--gray`) y oscuras (`--carbon`, `--night`, `--brand-mesh`).
 - Fuentes: *Archivo* para títulos y textos (`--font`, `--font-display`) y *JetBrains Mono* para menú, botones, etiquetas y
   números (`--font-mono`). Las mayúsculas las pone el CSS: en el HTML se escribe normal.
-- Un solo color de acento, rojo: `--accent` (botones, etiquetas, líneas), `--accent-dark` (al pasar el mouse) y
-  `--accent-bright` (títulos grandes sobre fondo oscuro). Para cambiar el color de toda la web, cambia esos tres y el
-  resplandor de `--brand-mesh`. Los colores del arcoíris quedan solo en los logos.
+- Colores del logo de FDP (nada de rojo): azul `--blue`, verde azulado `--teal`, verde `--green`, naranja `--orange`, magenta
+  `--magenta` y violeta `--violet`. El azul es el acento (`--accent`: botones, enlaces y etiquetas); los demás van en insignias,
+  bordes de tarjetas, pasos y sectores. `--brand-gradient` es para líneas y `--brand-gradient-light` para la segunda parte de los
+  títulos sobre fondo oscuro. Los botones llevan un color liso, nunca el degradado (el texto blanco no se leería).
 - Los títulos de portada (`.slide__title`, `.vband__title`) llevan la segunda parte en `<span class="accent">`. Como el
   texto queda partido, en `traducciones.json` cada parte tiene su propia traducción.
 - Antes de crear un componente nuevo, reutiliza los que ya existen: `.feature`, `.media-card`

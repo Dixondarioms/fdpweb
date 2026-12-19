@@ -26,7 +26,7 @@ WEB/
 - **WhatsApp**: +58 412-0846332 (`https://wa.me/584120846332`), en contacto, pie de página y botón flotante.
 - **Imágenes**: reemplaza el archivo en `public/img/` con el mismo nombre. Úsalas siempre en HD: a su
   resolución original y sin reducirlas por debajo del tamaño en que se muestran.
-- **Colores de la marca**: al inicio de `public/css/styles.css` (`--accent` es el rojo de botones y etiquetas; `--carbon` y `--night`, los fondos oscuros).
+- **Colores de la marca**: al inicio de `public/css/styles.css` (`--blue`, `--teal`, `--orange`, `--magenta`…; `--accent` es el de botones y enlaces; `--carbon` y `--night`, los fondos oscuros).
 
 Para ver los cambios en tu computador antes de publicar:
 

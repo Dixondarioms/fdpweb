@@ -28,14 +28,27 @@
   --carbon: #2b2b2d;
   --night: #121213;
 
-  /* Acento: botones, etiquetas y líneas. --accent-bright es para títulos grandes sobre fondo oscuro */
-  --accent: #cc0f24;
-  --accent-dark: #a30a1b;
-  --accent-bright: #f0283c;
+  /* Colores del logo de FDP. Todos se leen bien con texto blanco encima */
+  --blue: #3347c9;
+  --teal: #1a8171;
+  --green: #268349;
+  --orange: #a7631f;
+  --magenta: #c9307a;
+  --violet: #4b2bd6;
 
-  /* Fondo oscuro de portadas y franjas: carbón con un resplandor del acento y cuadrícula tenue */
+  /* Acento: botones, enlaces y etiquetas (el azul del logo) */
+  --accent: var(--blue);
+  --accent-dark: #25349b;
+
+  /* Degradado del logo: líneas y bordes. El claro es para títulos grandes sobre fondo oscuro */
+  --brand-gradient: linear-gradient(90deg, #3347c9, #1f9a87 25%, #2e9d57 42%, #e3862b 62%, #c9307a 82%, #4b2bd6);
+  --brand-gradient-light: linear-gradient(90deg, #7d95ff, #37c8b2 28%, #6bcb72 45%, #f5a445 68%, #f562a8);
+
+  /* Fondo oscuro de portadas y franjas: carbón con resplandores del logo y cuadrícula tenue */
   --brand-mesh:
-    radial-gradient(55% 75% at 88% 18%, rgba(204, 15, 36, 0.28), transparent 70%),
+    radial-gradient(45% 65% at 92% 12%, rgba(51, 71, 201, 0.42), transparent 70%),
+    radial-gradient(38% 55% at 70% 100%, rgba(201, 48, 122, 0.24), transparent 70%),
+    radial-gradient(34% 50% at 100% 80%, rgba(31, 154, 135, 0.22), transparent 70%),
     linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px) 0 0 / 56px 56px,
     linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px) 0 0 / 56px 56px,
     linear-gradient(135deg, #2b2b2d, #121213 65%);
@@ -94,8 +107,14 @@ button { font: inherit; }
 }
 .display--md { font-size: clamp(1.5rem, 2.8vw, 2.3rem); }
 
-/* Segunda parte de los títulos de portada, en el color de acento */
-.accent { color: var(--accent-bright); }
+/* Segunda parte de los títulos de portada, con el degradado del logo */
+.accent {
+  background: var(--brand-gradient-light);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@media (forced-colors: active) { .accent { background: none; color: CanvasText; } }
 
 /* ===== Botones y enlaces ===== */
 .btn {
@@ -143,7 +162,7 @@ button { font: inherit; }
 .link-arrow:hover { text-decoration: underline; text-underline-offset: 4px; }
 .link-arrow:hover::after { transform: translateX(4px); }
 
-/* Insignias: un solo color. Las variantes (badge--blue, badge--teal…) siguen en el HTML, por si se quiere volver a diferenciarlas */
+/* Insignias: cada una con un color del logo */
 .badge {
   display: inline-grid;
   place-items: center;
@@ -158,6 +177,12 @@ button { font: inherit; }
   font-weight: 800;
   line-height: 1;
 }
+.badge--blue { background: var(--blue); }
+.badge--teal { background: var(--teal); }
+.badge--green { background: var(--green); }
+.badge--orange { background: var(--orange); }
+.badge--magenta { background: var(--magenta); }
+.badge--violet { background: var(--violet); }
 
 /* ===== Encabezado: barra carbón fija, de lado a lado ===== */
 .header {
@@ -213,7 +238,7 @@ button { font: inherit; }
   color: #fff;
   transition: color 0.2s;
 }
-.nav a:not(.btn):hover { color: #ff8a95; }
+.nav a:not(.btn):hover { color: #8fa3ff; }
 .nav .btn { white-space: nowrap; }
 /* Botón de idioma (ES / EN) */
 .nav .nav__lang {
@@ -362,7 +387,7 @@ button { font: inherit; }
   flex-shrink: 0;
   width: 28px;
   height: 2px;
-  background: var(--accent-bright);
+  background: var(--brand-gradient);
 }
 .slide__title {
   color: #fff;
@@ -451,7 +476,7 @@ button { font: inherit; }
   bottom: 0;
   height: 4px;
   width: 0;
-  background: var(--accent);
+  background: var(--brand-gradient);
 }
 .hero__tab.is-active .hero__progress {
   animation: progress var(--slide-time, 7s) linear forwards;
@@ -483,7 +508,7 @@ button { font: inherit; }
   width: 44px;
   height: 3px;
   margin-bottom: 20px;
-  background: var(--accent);
+  background: var(--brand-gradient);
 }
 .section__head p {
   font-size: 1.1rem;
@@ -556,7 +581,7 @@ button { font: inherit; }
 /* Ilustración de sistemas embebidos: placa de circuito con el chip FDP */
 .rail-card__panel--circuit {
   background:
-    radial-gradient(circle at 50% 50%, rgba(204, 15, 36, 0.35), transparent 60%),
+    radial-gradient(circle at 50% 50%, rgba(75, 43, 214, 0.45), transparent 60%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 22px),
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 22px),
     var(--night);
@@ -577,19 +602,19 @@ button { font: inherit; }
   background: #111;
   outline: 2px dashed rgba(255, 255, 255, 0.35);
   outline-offset: 10px;
-  box-shadow: 0 0 40px rgba(204, 15, 36, 0.45);
+  box-shadow: 0 0 40px rgba(107, 77, 255, 0.55);
 }
 .art-board__chip img { width: 100%; height: 100%; }
 .art-board__trace {
   position: absolute;
-  background: linear-gradient(90deg, transparent, #f0283c, transparent);
+  background: linear-gradient(90deg, transparent, #5fd3c6, transparent);
   height: 2px;
   opacity: 0.8;
 }
 .art-board__trace--1 { top: 30%; left: 0; width: 45%; }
-.art-board__trace--2 { top: 70%; right: 0; width: 45%; background: linear-gradient(90deg, transparent, #f0283c, transparent); }
-.art-board__trace--3 { left: 30%; top: 0; width: 2px; height: 40%; background: linear-gradient(180deg, transparent, #f0283c, transparent); }
-.art-board__trace--4 { right: 30%; bottom: 0; width: 2px; height: 40%; background: linear-gradient(180deg, transparent, #f0283c, transparent); }
+.art-board__trace--2 { top: 70%; right: 0; width: 45%; background: linear-gradient(90deg, transparent, #f5b25a, transparent); }
+.art-board__trace--3 { left: 30%; top: 0; width: 2px; height: 40%; background: linear-gradient(180deg, transparent, #e2559b, transparent); }
+.art-board__trace--4 { right: 30%; bottom: 0; width: 2px; height: 40%; background: linear-gradient(180deg, transparent, #8fa0ff, transparent); }
 
 /* Ilustración de soporte: lista de servicios activos */
 .rail-card__panel--status {
@@ -916,10 +941,20 @@ button { font: inherit; }
   gap: 48px;
   align-items: center;
   padding: 56px;
-  border-left: 6px solid var(--accent);
+  border-left: 6px solid var(--blue);
   background: linear-gradient(135deg, var(--carbon), var(--night));
   color: rgba(255, 255, 255, 0.9);
 }
+.sector--teal { border-left-color: var(--teal); }
+.sector--teal .checks li::before { background: var(--teal); }
+.sector--violet { border-left-color: var(--violet); }
+.sector--violet .checks li::before { background: var(--violet); }
+.sector--orange { border-left-color: var(--orange); }
+.sector--orange .checks li::before { background: var(--orange); }
+.sector--magenta { border-left-color: var(--magenta); }
+.sector--magenta .checks li::before { background: var(--magenta); }
+.sector--green { border-left-color: var(--green); }
+.sector--green .checks li::before { background: var(--green); }
 .sector h3 {
   color: #fff;
   font-family: var(--font-display);
@@ -982,6 +1017,8 @@ button { font: inherit; }
   font-size: 2.6rem;
   line-height: 1;
 }
+.step:nth-child(2) .step__num { color: var(--teal); }
+.step:nth-child(3) .step__num { color: var(--magenta); }
 .step h3 {
   font-family: var(--font-display);
   font-stretch: 108%;
@@ -1135,7 +1172,7 @@ button { font: inherit; }
 }
 .vision h3 { font-weight: 800; font-size: 1.1rem; text-transform: uppercase; }
 .vision p { margin: 0; color: var(--muted); }
-.vision + .vision { margin-top: 16px; }
+.vision + .vision { margin-top: 16px; border-left-color: var(--magenta); }
 .vision__tags {
   display: flex;
   flex-wrap: wrap;
@@ -1172,7 +1209,7 @@ button { font: inherit; }
   background: #fff;
 }
 .team__card .badge { margin-bottom: 16px; }
-/* Íconos de letras y trazos, planos y en el color de acento (el brillo y el relieve del SVG no se muestran) */
+/* Íconos de letras y trazos, planos y con el degradado del logo (el brillo y el relieve del SVG no se muestran) */
 .glyph-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .glyph {
   display: block;
@@ -1186,13 +1223,13 @@ button { font: inherit; }
   font-weight: 800;
   font-size: 40px;
 }
-.glyph__tubo text { fill: var(--accent); }
+.glyph__tubo text { fill: url(#fdp-arco); }
 .glyph__tubo path {
   fill: none;
-  stroke: var(--accent);
+  stroke: url(#fdp-arco);
   stroke-width: 8;
 }
-.glyph__tubo .lleno { fill: var(--accent); stroke-width: 2; }
+.glyph__tubo .lleno { fill: url(#fdp-arco); stroke-width: 2; }
 .glyph__lustre,
 .glyph__brillo { display: none; }
 /* En la lista de "Otros proyectos" los íconos van más chicos, a la izquierda del nombre */
@@ -1209,12 +1246,10 @@ button { font: inherit; }
   color: #fff;
 }
 .others .more a:hover {
-  border-color: var(--accent-bright);
+  border-color: #8fa3ff;
   background: rgba(255, 255, 255, 0.1);
 }
-.others .glyph__tubo text { fill: var(--accent-bright); }
-.others .glyph__tubo path { stroke: var(--accent-bright); }
-.others .glyph__tubo .lleno { fill: var(--accent-bright); }
+.others .glyph { filter: brightness(1.35); }
 .team__card p {
   margin: 0;
   color: var(--muted);
@@ -1317,7 +1352,7 @@ button { font: inherit; }
   width: 24px;
   height: 2px;
   margin-top: 12px;
-  background: var(--accent-bright);
+  background: var(--brand-gradient);
 }
 .footer ul {
   list-style: none;
@@ -1405,9 +1440,15 @@ button { font: inherit; }
 }
 .pfeature {
   padding: 30px 28px;
-  border-top: 3px solid var(--accent);
+  border-top: 3px solid var(--blue);
   background: var(--gray);
 }
+/* El borde de cada tarjeta lleva el mismo color que su insignia */
+.pfeature:has(.badge--teal) { border-top-color: var(--teal); }
+.pfeature:has(.badge--green) { border-top-color: var(--green); }
+.pfeature:has(.badge--orange) { border-top-color: var(--orange); }
+.pfeature:has(.badge--magenta) { border-top-color: var(--magenta); }
+.pfeature:has(.badge--violet) { border-top-color: var(--violet); }
 .pfeature .badge { margin-bottom: 18px; }
 .pfeature h3 {
   font-family: var(--font-display);
