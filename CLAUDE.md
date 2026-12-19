@@ -80,11 +80,17 @@ en lugar de `.phero` y tiene los clips de escenarios. Todas siguen el mismo orde
 
 ### Estilo visual
 
-- Inspirado en adobe.com: encabezado flotante con efecto vidrio, portada a pantalla completa con carrusel,
-  hoja blanca con esquinas redondeadas que sube sobre la portada, títulos muy grandes y gruesos
-  (fuente *Inter Tight*, clase `.display`), botones en píldora negros o blancos y tarjetas redondeadas.
-- Colores de marca tomados del logo: azul `--blue`, verde azulado `--teal`, verde `--green`, naranja `--orange`,
-  magenta `--magenta` y violeta `--violet`, más el degradado `--brand-gradient`.
+- Inspirado en lasershot.com (solo el estilo: nunca copies su logo, textos ni imágenes): barra de encabezado carbón fija de
+  lado a lado, portada a pantalla completa con carrusel, títulos en MAYÚSCULAS muy gruesos y alineados a la izquierda
+  (`.display`), botones rectangulares y **esquinas siempre rectas** (solo son redondos los botones de pausa, el de WhatsApp y
+  los puntos del radar). Secciones blancas, gris claro (`--gray`) y oscuras (`--carbon`, `--night`, `--brand-mesh`).
+- Fuentes: *Archivo* para títulos y textos (`--font`, `--font-display`) y *JetBrains Mono* para menú, botones, etiquetas y
+  números (`--font-mono`). Las mayúsculas las pone el CSS: en el HTML se escribe normal.
+- Un solo color de acento, rojo: `--accent` (botones, etiquetas, líneas), `--accent-dark` (al pasar el mouse) y
+  `--accent-bright` (títulos grandes sobre fondo oscuro). Para cambiar el color de toda la web, cambia esos tres y el
+  resplandor de `--brand-mesh`. Los colores del arcoíris quedan solo en los logos.
+- Los títulos de portada (`.slide__title`, `.vband__title`) llevan la segunda parte en `<span class="accent">`. Como el
+  texto queda partido, en `traducciones.json` cada parte tiene su propia traducción.
 - Antes de crear un componente nuevo, reutiliza los que ya existen: `.feature`, `.media-card`
   (y `.media-card--wide`), `.rail-card`, `.app-card`, `.brand`, `.sector`, `.pill`, `.checks` y `.badge--*`.
 - Si agregas un tipo de tarjeta nuevo, súmalo a la lista `revealItems` en `js/main.js` para que tenga la animación de aparición.
@@ -186,7 +192,7 @@ Ninguna imagen puede verse borrosa ni de mala calidad.
   Tampoco uses `innerHTML`, `eval` ni `document.write` (Trusted Types está activo); usa `textContent` y `createElement`.
 - **Recursos externos**: solo están permitidas las estadísticas de Cloudflare (`static.cloudflareinsights.com`).
   Los videos solo pueden venir de este mismo sitio (`media-src 'self'`); no incrustes YouTube ni otros reproductores.
-  Las fuentes (Inter e Inter Tight) están en `public/fonts/` con su licencia; no vuelvas a usar Google Fonts. Si hace falta algo de otro dominio (un video, un mapa, un script),
+  Las fuentes (Archivo y JetBrains Mono) están en `public/fonts/` con su licencia (Inter e Inter Tight siguen ahí solo para el generador de videos: no las borres); no vuelvas a usar Google Fonts. Si hace falta algo de otro dominio (un video, un mapa, un script),
   agrégalo a la directiva correcta de la CSP en `_headers`, explica a ella el riesgo y pruébalo antes de publicar.
 - Los enlaces que abren otra pestaña (`target="_blank"`) llevan siempre `rel="noopener"`.
 - La web solo responde en `fdpsoftware.org` (`workers_dev` y `preview_urls` están en `false` en `wrangler.jsonc`).
